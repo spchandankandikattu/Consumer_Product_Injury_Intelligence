@@ -1,0 +1,4 @@
+model,accuracy,macro_f1,training_rows,training_seconds
+Bidirectional GRU,0.936,0.936,211943,362
+LSTM,0.9282,0.9276,211943,291
+TF-IDF + Logistic Regression,0.919,0.9188,211943,44

@@ -1,0 +1,22 @@
+# All packages for the notebooks and the app. Use Python 3.12 (64-bit).
+# The versions are fixed, because the saved models must be opened with the same versions.
+pandas==3.0.5
+numpy==2.5.3
+matplotlib==3.11.2
+seaborn==0.13.2
+scikit-learn==1.9.1
+imbalanced-learn==0.14.2
+xgboost==3.5.0
+shap==0.54.1
+tensorflow==2.22.1
+joblib==1.6.0
+faiss-cpu==1.16.1
+pyarrow==26.0.1
+streamlit==1.69.0
+plotly==7.3.0
+google-genai==3.12.0
+notebook
+ipykernel
+
+# Optional, only for DistilBERT (notebook 04) and Sentence Transformers (notebook 06):
+# pip install torch transformers sentence-transformers

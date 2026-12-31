@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.DS_Store
+01_Data/raw/*.tsv
+01_Data/processed/llm_answers_*.csv
+# larger than the 100 MB limit of GitHub
+06_PowerBI/01_Datasets/Fact_Injury_Cases.csv

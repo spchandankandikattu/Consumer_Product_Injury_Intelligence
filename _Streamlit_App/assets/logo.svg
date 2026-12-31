@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="44" viewBox="0 0 250 44">
+  <path d="M20 3 L36 9 V21 C36 31 29 38 20 41 C11 38 4 31 4 21 V9 Z" fill="#2A7F8E"/>
+  <path d="M17 13 h6 v6 h6 v6 h-6 v6 h-6 v-6 h-6 v-6 h6 z" fill="#FFFFFF"/>
+  <text x="46" y="19" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Consumer Product</text>
+  <text x="46" y="37" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#DCE7F3">Injury Intelligence</text>
+</svg>

@@ -1,0 +1,801 @@
+product_code,product_name,product_group
+102,Wringer washing machines,Kitchen products and appliances
+106,Electric clothes dryers without washers,Kitchen products and appliances
+107,Gas clothes dryers without washers,Kitchen products and appliances
+110,Electric heating pads,Kitchen products and appliances
+112,Sewing machines or accessories,Kitchen products and appliances
+113,Floor buffers or waxers,Kitchen products and appliances
+114,Rug shampooers,Kitchen products and appliances
+115,Vacuum cleaners,Kitchen products and appliances
+116,Electric brooms,Kitchen products and appliances
+118,Gas water heaters,Kitchen products and appliances
+119,Electric water heaters,Kitchen products and appliances
+125,Water softeners or conditioners (appliances),Kitchen products and appliances
+127,"Clothes dryers, not specified",Kitchen products and appliances
+131,"Propane, lp or butane gas tanks or fittings",Kitchen products and appliances
+132,Electric blankets or sheets,Beds and bedding
+133,Other water heaters,Kitchen products and appliances
+134,"Water heaters, not specified",Kitchen products and appliances
+136,Drinking fountains,Kitchen products and appliances
+137,Automatic doors or door openers,Kitchen products and appliances
+138,Automatic garage doors or door openers,Kitchen products and appliances
+139,Incinerators,Kitchen products and appliances
+140,"Washing machines, other or not specified",Kitchen products and appliances
+212,Electric corn poppers,Kitchen products and appliances
+213,Electric can openers,Kitchen products and appliances
+214,Dishwashers,Kitchen products and appliances
+215,Electric blenders,Kitchen products and appliances
+216,"Electric counter-top ovens, broilers or toaster ovens",Kitchen products and appliances
+217,Electric coffee makers or teapots,Kitchen products and appliances
+218,Electric or battery-powered knives,Kitchen products and appliances
+219,Electric deep fryers,Kitchen products and appliances
+221,Food warmers,Kitchen products and appliances
+222,Electric frying pans and skillets,Kitchen products and appliances
+223,Electric griddles,Kitchen products and appliances
+224,Hot plates,Kitchen products and appliances
+227,Ice makers (separate from refrigerators),Kitchen products and appliances
+231,Electric mixers,Kitchen products and appliances
+232,Electric scissors,Kitchen products and appliances
+234,Toasters,Kitchen products and appliances
+235,Electric waffle irons,Kitchen products and appliances
+236,Faucet water heaters,Kitchen products and appliances
+237,Garbage disposers,Kitchen products and appliances
+240,Electric knife sharpeners,Kitchen products and appliances
+241,Rotisseries,Kitchen products and appliances
+252,Trash compactors,Kitchen products and appliances
+255,Clothes steamers,Kitchen products and appliances
+263,Freezers (separate from refrigerators),Kitchen products and appliances
+264,Microwave ovens,Kitchen products and appliances
+268,Slow cookers,Kitchen products and appliances
+269,Electric kettles or hot pots,Kitchen products and appliances
+270,Ice crushers,Kitchen products and appliances
+271,Juicers,Kitchen products and appliances
+274,Ice cream makers,Kitchen products and appliances
+275,Food processors,Kitchen products and appliances
+276,Refrigerators,Kitchen products and appliances
+277,Clothing irons,Kitchen products and appliances
+278,Electric ranges or ovens (excl counter-top ovens),Kitchen products and appliances
+279,Gas ranges or ovens,Kitchen products and appliances
+280,Other ranges or ovens,Kitchen products and appliances
+281,"Ranges or ovens, not specified",Kitchen products and appliances
+304,Humidifiers,Kitchen products and appliances
+305,Vaporizers,Kitchen products and appliances
+306,Dehumidifiers,Kitchen products and appliances
+307,Air purifiers,Kitchen products and appliances
+308,Boilers,Kitchen products and appliances
+309,Coal furnaces,Kitchen products and appliances
+310,Gas furnaces,Kitchen products and appliances
+311,Oil furnaces,Kitchen products and appliances
+312,Electric baseboard heaters,Kitchen products and appliances
+316,"Wood burning fireplaces, factory built",Kitchen products and appliances
+322,"Furnaces, other or not specified",Kitchen products and appliances
+334,"Gas-burning fireplaces, factory built",Kitchen products and appliances
+336,Built-in fireplaces,Kitchen products and appliances
+340,Thermostats (for heating or cooling systems),Kitchen products and appliances
+342,"Fireplaces, not specified",Kitchen products and appliances
+346,"Electric fireplaces, factory built",Kitchen products and appliances
+348,Portable electric heaters,Kitchen products and appliances
+365,Heat pumps,Kitchen products and appliances
+367,Coal or wood-burning stoves,Kitchen products and appliances
+371,Ductwork for heating or cooling systems,Kitchen products and appliances
+372,"Brick, stone or masonry chimneys",Kitchen products and appliances
+373,"Metal chimneys, stovepipes or flues",Kitchen products and appliances
+374,Pipes (excluding smoking pipes),Kitchen products and appliances
+378,"Chimneys, not specified",Kitchen products and appliances
+379,Radiators (excluding vehicle radiators),Kitchen products and appliances
+380,Fans,Kitchen products and appliances
+381,Air conditioners,Kitchen products and appliances
+384,Floor furnaces (built into floor),Kitchen products and appliances
+388,"Electric heaters, not elsewhere classified",Kitchen products and appliances
+390,"Heat tapes, electric",Kitchen products and appliances
+391,Portable gas or lp heaters,Kitchen products and appliances
+392,"Gas or lp heaters, other or not specified",Kitchen products and appliances
+393,"Heaters or heating systems, other or not specified",Kitchen products and appliances
+394,Outdoor patio heaters or firepits (manufactured),Kitchen products and appliances
+399,Kerosene or oil heaters,Kitchen products and appliances
+401,Nonelectric can openers,Kitchen products and appliances
+405,Unpowered coffee makers or teapots,Kitchen products and appliances
+408,Ironing boards or covers,Kitchen products and appliances
+412,Pressure cookers or canners,Kitchen products and appliances
+413,"Waste containers, trash baskets or refuse bins",Kitchen products and appliances
+416,Corkscrews,Kitchen products and appliances
+417,Flatware (excl. knives),Kitchen products and appliances
+419,"Tie racks, belt racks or other clothes hangers",Kitchen products and appliances
+420,Manual scissors,Kitchen products and appliances
+421,Nonelectric knife sharpeners,Kitchen products and appliances
+422,Bottle openers,Kitchen products and appliances
+427,Ice picks,Kitchen products and appliances
+428,"Kitchen gadgets, not elsewhere classified",Kitchen products and appliances
+429,Food skewers,Kitchen products and appliances
+431,Toothpicks or hors d'oeuvres picks,Kitchen products and appliances
+432,Trays (excl. food warmers),Kitchen products and appliances
+434,Doorstops,Kitchen products and appliances
+435,"Kitchen mixing bowls, canisters or similar containers",Kitchen products and appliances
+436,"Potholders, oven mitts or hot pads",Kitchen products and appliances
+438,Laundry baskets,Kitchen products and appliances
+443,Drinking straws,Kitchen products and appliances
+444,"Knife sharpeners, not specified",Kitchen products and appliances
+450,"Scissors, not specified",Kitchen products and appliances
+452,"Coffee makers or teapots, not specified",Kitchen products and appliances
+453,"Can openers, not specified",Kitchen products and appliances
+460,Metal cookware (nonelectric),Kitchen products and appliances
+461,Nonmetal cookware (nonelectric),Kitchen products and appliances
+462,Chafing dishes or fondue pots,Kitchen products and appliances
+463,"Candles, candlesticks and other candle holders",Kitchen products and appliances
+464,"Knives, not elsewhere classified",Kitchen products and appliances
+465,Other cookware,Kitchen products and appliances
+466,"Cookware, not specified",Kitchen products and appliances
+469,Slicers and choppers,Kitchen products and appliances
+471,Food grinders,Kitchen products and appliances
+474,"Tableware & accessories (excluding drinking glass,cups,mugs)",Kitchen products and appliances
+477,Thermometers (excluding medical thermometers),Kitchen products and appliances
+478,"Drinking glasses, cups, and mugs",Kitchen products and appliances
+480,Manual cleaning equipment (excl. buckets and pails),Kitchen products and appliances
+481,Bread making machines,Kitchen products and appliances
+482,"Appliances, other and not specified",Kitchen products and appliances
+519,Television tables or stands,"Chairs, tables and other furniture"
+529,"Telescopes, binoculars, microscopes, magnifying glasses","Containers, chemicals and other items"
+530,Phonograph records,"Containers, chemicals and other items"
+531,Recording tapes,"Containers, chemicals and other items"
+532,Glass bottle cutting equipment,"Containers, chemicals and other items"
+533,Lapidary equipment,"Containers, chemicals and other items"
+536,Photographic equipment,"Containers, chemicals and other items"
+545,Amateur two-way radios,"Containers, chemicals and other items"
+546,Stereo or hi-fi components or accessories,"Containers, chemicals and other items"
+547,"Sound recording or receiving equipment, not specified","Containers, chemicals and other items"
+549,Projectors,"Containers, chemicals and other items"
+550,Telephones or telephone accessories,"Containers, chemicals and other items"
+552,"Antennas, not specified","Containers, chemicals and other items"
+555,Radios (self-contained units),"Containers, chemicals and other items"
+556,Tape recorders or players (self-contained units),"Containers, chemicals and other items"
+557,Computers (equipment and electronic games),"Containers, chemicals and other items"
+558,Indoor antennas (separate),"Containers, chemicals and other items"
+559,"Radios, not specified","Containers, chemicals and other items"
+561,Outdoor antennas (separate),"Containers, chemicals and other items"
+562,Laser pointers,"Containers, chemicals and other items"
+563,Record players (self-contained units),"Containers, chemicals and other items"
+565,"Musical instruments, electric or battery operated","Containers, chemicals and other items"
+566,"Musical instrmnts, not elect. or battery or not spec.","Containers, chemicals and other items"
+567,Coaxial cable,"Containers, chemicals and other items"
+569,Art or ceramics supplies and equipment (excl. paintbrushes),"Containers, chemicals and other items"
+571,Business and office machines,"Containers, chemicals and other items"
+572,Televisions,"Containers, chemicals and other items"
+573,"Other sound recording, reproducing or receiving equip.","Containers, chemicals and other items"
+574,"Remote control, universal or ns (excl. remotes for toys)","Containers, chemicals and other items"
+575,Compact discs (cds) and dvds,"Containers, chemicals and other items"
+576,Video players and recorders (excl. cameras),"Containers, chemicals and other items"
+604,"Desks, chests, bureaus or buffets","Chairs, tables and other furniture"
+606,Generators or power plants,"Tools, garden and hardware"
+609,Glass bathtub or shower enclosures,Bathroom fixtures
+610,Nonglass bathtub or shower enclosures,Bathroom fixtures
+611,Bathtubs or showers,Bathroom fixtures
+612,"Runners, throw rugs or doormats","Floors, rugs and carpets"
+613,"Room-sized, wall-to-wall or outdoor carpeting","Floors, rugs and carpets"
+617,"Draperies, curtains, shower curtains(fabric or plastic)","Doors, windows, walls and yard structures"
+618,Stepladders,Ladders and step stools
+620,Step stools,Ladders and step stools
+623,Butane or lp gas meters,"Containers, chemicals and other items"
+627,Light bulbs,"Containers, chemicals and other items"
+628,Electric chandeliers or other attached light fixtures,"Containers, chemicals and other items"
+638,"Window shades, venetian blinds or indoor shutters","Doors, windows, walls and yard structures"
+639,Flashlights or battery-powered lanterns,"Containers, chemicals and other items"
+648,Sinks,Bathroom fixtures
+649,Toilets,Bathroom fixtures
+651,Table linens,"Containers, chemicals and other items"
+652,"Pictures, picture frames or wall decorations","Containers, chemicals and other items"
+653,Artificial flowers or plants,"Containers, chemicals and other items"
+654,"Knickknacks, statues, vases or urns","Containers, chemicals and other items"
+657,Towel racks or bars,Bathroom fixtures
+661,Bunk beds,Beds and bedding
+662,Waterbeds or water pillows,Beds and bedding
+663,Fireplace equipment,"Containers, chemicals and other items"
+666,Towels or cloths,Bathroom fixtures
+667,"Bedspreads, throws or comforters",Beds and bedding
+669,Clothespins,"Containers, chemicals and other items"
+670,Recliner chair,"Chairs, tables and other furniture"
+671,Rocking chair,"Chairs, tables and other furniture"
+672,Laundry hampers,"Containers, chemicals and other items"
+676,"Rugs or carpets, not specified","Floors, rugs and carpets"
+679,"Sofas, couches, davenports, divans or studio couches","Chairs, tables and other furniture"
+680,"Convertible beds, hideaway beds or sofa beds",Beds and bedding
+685,Extension cords,"Containers, chemicals and other items"
+687,Benches,"Chairs, tables and other furniture"
+689,"Blankets, not specified",Beds and bedding
+692,Magazine racks or book ends,"Chairs, tables and other furniture"
+693,Footlockers,"Chairs, tables and other furniture"
+698,Hot tubs or home spas,Bathroom fixtures
+699,Faucets or spigots,Bathroom fixtures
+701,Fire extinguishers,"Containers, chemicals and other items"
+702,Fire or smoke alarms,"Containers, chemicals and other items"
+704,Burglar alarms,"Containers, chemicals and other items"
+706,"Lightning rods, arresters or other grounding devices","Containers, chemicals and other items"
+707,"Padlocks, chain locks or other locks","Containers, chemicals and other items"
+709,Safes,"Containers, chemicals and other items"
+710,Electric timers,"Containers, chemicals and other items"
+711,Fire escape devices,"Containers, chemicals and other items"
+712,Carbon monoxide detectors,"Containers, chemicals and other items"
+713,Fire sprinklers,"Containers, chemicals and other items"
+714,Combination fire/smoke alarm and carbon monoxide detector,"Containers, chemicals and other items"
+803,Power sanders,"Tools, garden and hardware"
+804,Power routers,"Tools, garden and hardware"
+805,Power lathes,"Tools, garden and hardware"
+807,Power jointers,"Tools, garden and hardware"
+808,Power shapers,"Tools, garden and hardware"
+809,Other portable or stationary power tools,"Tools, garden and hardware"
+814,"Hoists, lifts, jacks or jack stands","Tools, garden and hardware"
+815,Electrical testing equipment,"Tools, garden and hardware"
+819,Electric motors (separate),"Tools, garden and hardware"
+820,Internal combustion engines (nonvehicular),"Tools, garden and hardware"
+821,Automotive tools or accessories,"Tools, garden and hardware"
+823,Air compressors (separate),"Tools, garden and hardware"
+827,Hammers,"Tools, garden and hardware"
+828,Screwdrivers,"Tools, garden and hardware"
+829,Manual drills,"Tools, garden and hardware"
+830,Hand saws,"Tools, garden and hardware"
+832,Portable circular power saws,"Tools, garden and hardware"
+833,Workshop compounds or chemicals,"Tools, garden and hardware"
+834,Heavy-duty workshop staplers,"Tools, garden and hardware"
+835,Toolboxes or tool kits,"Tools, garden and hardware"
+836,Knives with replaceable blades,"Tools, garden and hardware"
+837,"Wire, not specified","Tools, garden and hardware"
+841,Bench or table saws,"Tools, garden and hardware"
+842,Band saws,"Tools, garden and hardware"
+843,Radial arm saws,"Tools, garden and hardware"
+845,"Saws, not specified","Tools, garden and hardware"
+847,"Drills, not specified","Tools, garden and hardware"
+852,Rope or string,"Tools, garden and hardware"
+854,Workshop furnishings,"Tools, garden and hardware"
+855,Portable power drills and accessories,"Tools, garden and hardware"
+856,Stationary power drills and accessories,"Tools, garden and hardware"
+857,"Pliers, wire cutters or wrenches","Tools, garden and hardware"
+859,"Soldering equipment, not specified","Tools, garden and hardware"
+862,Manual filing or sanding tools,"Tools, garden and hardware"
+864,Sabre saws,"Tools, garden and hardware"
+866,Electric soldering equipment,"Tools, garden and hardware"
+868,Nonelectric soldering equipment,"Tools, garden and hardware"
+869,Glue guns,"Tools, garden and hardware"
+870,"Awls, chisels or planes","Tools, garden and hardware"
+871,"Power drills or accessories, not specified","Tools, garden and hardware"
+874,Cutting torches,"Tools, garden and hardware"
+875,Jigsaws,"Tools, garden and hardware"
+877,Trouble lights or extension work lights,"Tools, garden and hardware"
+878,Levels,"Tools, garden and hardware"
+879,Vises or workshop clamps,"Tools, garden and hardware"
+880,Drain snakes,"Tools, garden and hardware"
+881,Other manual workshop tools,"Tools, garden and hardware"
+882,Nail guns or stud drivers,"Tools, garden and hardware"
+883,Battery chargers/adapters,"Containers, chemicals and other items"
+884,Batteries,"Containers, chemicals and other items"
+885,"Chains, not elsewhere classified","Tools, garden and hardware"
+886,Stretch cords or stretch straps,"Tools, garden and hardware"
+887,"Painting equip., powered (sprayers, rollers, brushes)","Tools, garden and hardware"
+888,"Sprayers, not elsewhere classified","Tools, garden and hardware"
+890,"Torches, not specified","Tools, garden and hardware"
+893,"Tools, not specified","Tools, garden and hardware"
+894,Hacksaws,"Tools, garden and hardware"
+895,"Power saws, other or not specified","Tools, garden and hardware"
+896,Welding equipment,"Tools, garden and hardware"
+897,"Power workshop grinders, buffers or polishers","Tools, garden and hardware"
+898,"Manual workshop grinders, buffers or polishers","Tools, garden and hardware"
+899,"Workshop grinders, buffers or polishers, n.s.","Tools, garden and hardware"
+904,Floor waxes,"Containers, chemicals and other items"
+905,Furniture polishes or waxes,"Containers, chemicals and other items"
+908,Paint thinners or varnish thinners,"Containers, chemicals and other items"
+909,Adhesives,"Containers, chemicals and other items"
+910,Gasoline,"Containers, chemicals and other items"
+913,Lubricants,"Containers, chemicals and other items"
+914,Dry ice,"Containers, chemicals and other items"
+915,Methyl alcohol (solvent),"Containers, chemicals and other items"
+917,Charcoal,"Containers, chemicals and other items"
+920,Caulking or spackling compounds,"Containers, chemicals and other items"
+921,"Chemicals, not elsewhere classified","Containers, chemicals and other items"
+925,"Paintbrushes or rollers, manual","Containers, chemicals and other items"
+927,Tapes (with adhesive surfaces),"Containers, chemicals and other items"
+929,Drain cleaners,"Containers, chemicals and other items"
+930,"Ammonia, household","Containers, chemicals and other items"
+931,"Metal polishes, tarnish removers or preventatives","Containers, chemicals and other items"
+932,Shoe polishes,"Containers, chemicals and other items"
+933,Turpentine,"Containers, chemicals and other items"
+934,Dishwasher detergents,"Containers, chemicals and other items"
+936,Acids,"Containers, chemicals and other items"
+937,Rust removers,"Containers, chemicals and other items"
+938,Swimming pool chemicals,"Containers, chemicals and other items"
+940,Lighter fluids,"Containers, chemicals and other items"
+941,Fuels for chafing dishes or fondue pots,"Containers, chemicals and other items"
+942,Oven cleaners,"Containers, chemicals and other items"
+945,Pine oil cleaning and disinfectant preparations,"Containers, chemicals and other items"
+949,Laundry soaps or detergents,"Containers, chemicals and other items"
+951,Toilet bowl products,"Containers, chemicals and other items"
+952,Fabric treatment products,"Containers, chemicals and other items"
+953,Abrasive cleaners,"Containers, chemicals and other items"
+954,General purpose household cleaners,"Containers, chemicals and other items"
+955,Automotive chemicals,"Containers, chemicals and other items"
+956,Bleaches (noncosmetic),"Containers, chemicals and other items"
+957,Dyes (noncosmetic),"Containers, chemicals and other items"
+959,"Polishes, not specified","Containers, chemicals and other items"
+960,"Paints, varnishes or shellacs","Containers, chemicals and other items"
+961,Rust preventatives,"Containers, chemicals and other items"
+962,Diesel fuels,"Containers, chemicals and other items"
+963,Kerosene,"Containers, chemicals and other items"
+964,Lamp oils,"Containers, chemicals and other items"
+965,"Fuel oils, not specified","Containers, chemicals and other items"
+966,Antifreeze,"Containers, chemicals and other items"
+967,Windshield wiper fluids,"Containers, chemicals and other items"
+968,Caustics,"Containers, chemicals and other items"
+969,Lye,"Containers, chemicals and other items"
+970,Wallpaper cleaners (chemical),"Containers, chemicals and other items"
+971,Wallpaper steamers,"Containers, chemicals and other items"
+972,"Paint or varnish removers, paintbrush cleaners","Containers, chemicals and other items"
+973,Liquid room deodorizers or fresheners,"Containers, chemicals and other items"
+974,Solid room deodorizers or fresheners,"Containers, chemicals and other items"
+975,"Room deodorizers or fresheners, not specified","Containers, chemicals and other items"
+976,"Detergents, not specified","Containers, chemicals and other items"
+977,Spot removers or cleaning fluids,"Containers, chemicals and other items"
+978,"Automotive waxes, polishes or cleaners","Containers, chemicals and other items"
+979,Dishwashing liquid,"Containers, chemicals and other items"
+980,Fuel storage tanks,"Containers, chemicals and other items"
+981,Gasoline cans,"Containers, chemicals and other items"
+982,School laboratory chemicals,"Containers, chemicals and other items"
+983,Soaps (excl. laundry soaps or detergents),"Containers, chemicals and other items"
+984,"Solvents, other or not specified","Containers, chemicals and other items"
+1023,"Fertilizers, not specified","Tools, garden and hardware"
+1053,Fertilizers and other chemicals for outdoor use,"Tools, garden and hardware"
+1062,"Tractors, other or not specified, n.o.s.","Tools, garden and hardware"
+1102,Vacuum containers,"Containers, chemicals and other items"
+1103,Self-contained openers,"Containers, chemicals and other items"
+1107,Other containers,"Containers, chemicals and other items"
+1112,Metal containers,"Containers, chemicals and other items"
+1114,Cardboard products,"Containers, chemicals and other items"
+1116,Containers with key openers,"Containers, chemicals and other items"
+1120,Glass soft drink bottles,"Containers, chemicals and other items"
+1122,Glass alcoholic beverage bottles,"Containers, chemicals and other items"
+1123,Plastic containers (rigid or semi-rigid),"Containers, chemicals and other items"
+1124,Glass tubing or test tubes,"Containers, chemicals and other items"
+1125,Wooden containers,"Containers, chemicals and other items"
+1127,Nonglass bottles or jars,"Containers, chemicals and other items"
+1128,Paper bags,"Containers, chemicals and other items"
+1130,Plastic bags,"Containers, chemicals and other items"
+1131,Plastic wrapping products,"Containers, chemicals and other items"
+1133,Aerosol containers,"Containers, chemicals and other items"
+1134,Other glass bottles or jars,"Containers, chemicals and other items"
+1135,"Bottles or jars, not specified","Containers, chemicals and other items"
+1136,Canning jars,"Containers, chemicals and other items"
+1137,Paper products,"Containers, chemicals and other items"
+1138,Pressurized containers (nonaerosol),"Containers, chemicals and other items"
+1139,Aluminum foil wrapping products,"Containers, chemicals and other items"
+1140,"Glass bottles or jars, not specified","Containers, chemicals and other items"
+1141,"Containers, not specified","Containers, chemicals and other items"
+1143,Buckets or pails,"Containers, chemicals and other items"
+1144,"Bags, not elsewhere classified","Containers, chemicals and other items"
+1145,Other specified plastic products,"Containers, chemicals and other items"
+1200,"Sports and recreational activity, n.e.c.","Exercise, swimming and other sports"
+1205,"Basketball, activity and related equipment",Ball and team sports
+1206,"Bowling (activity, apparel or equipment)","Exercise, swimming and other sports"
+1207,"Boxing (activity, apparel or equipment)","Exercise, swimming and other sports"
+1208,"Croquet (activity, apparel or equipment)","Exercise, swimming and other sports"
+1211,"Football (activity, apparel or equipment)",Ball and team sports
+1212,"Golf (activity, apparel or equipment)",Ball and team sports
+1213,"Golf carts, motorized vehicle","Scooters, e-bikes and off-road vehicles"
+1215,"Lacrosse (activity, apparel or equipment)",Ball and team sports
+1217,Sleds,"Exercise, swimming and other sports"
+1233,Trampolines,"Toys, playground and baby products"
+1234,Treehouses or playhouses,"Toys, playground and baby products"
+1235,"Archery (activity, apparel or equipment)","Exercise, swimming and other sports"
+1237,"Gas, air or spring-operated guns","Exercise, swimming and other sports"
+1239,"Horseback riding (activity, apparel or equipment)","Exercise, swimming and other sports"
+1240,Aquariums or accessories,"Exercise, swimming and other sports"
+1242,Slides or sliding boards,"Toys, playground and baby products"
+1243,See-saws or teeter boards,"Toys, playground and baby products"
+1244,Monkey bars or other playground climbing apparatus,"Toys, playground and baby products"
+1257,"Horseshoes (activity, apparel or equipment)","Exercise, swimming and other sports"
+1258,"Mountain climbing (activity, apparel or equipment)","Exercise, swimming and other sports"
+1260,"Billiards or pool (activity, apparel or equipment)","Exercise, swimming and other sports"
+1261,"Surfing (activity, apparel or equipment)","Exercise, swimming and other sports"
+1264,"Water skiing (activity, apparel or equipment)","Exercise, swimming and other sports"
+1266,"Volleyball (activity, apparel or equipment)",Ball and team sports
+1267,"Soccer (activity, apparel or equipment)",Ball and team sports
+1269,"Table tennis (activity, apparel or equipment)",Ball and team sports
+1270,"Wrestling (activity, apparel or equipment)","Exercise, swimming and other sports"
+1271,Batons,"Exercise, swimming and other sports"
+1272,Gymnastics and associated equipment,"Exercise, swimming and other sports"
+1273,Toboggans,"Exercise, swimming and other sports"
+1274,Snow disks,"Exercise, swimming and other sports"
+1275,"Scuba diving (activity, apparel or equipment)","Exercise, swimming and other sports"
+1276,"Tetherball (activity, apparel or equipment)","Exercise, swimming and other sports"
+1277,Swimming pool slides,"Exercise, swimming and other sports"
+1278,Diving or diving boards,"Exercise, swimming and other sports"
+1279,"Ice hockey (activity, apparel or equipment)",Ball and team sports
+1282,"Handball (activity, apparel or equipment)",Ball and team sports
+1283,"Unicycles, unpowered or unspecified",Bicycles
+1284,"Swimming pools, not specified","Exercise, swimming and other sports"
+1290,"Snowmobiles (activity, apparel or equipment)","Scooters, e-bikes and off-road vehicles"
+1293,Amusement attractions (including rides),"Exercise, swimming and other sports"
+1294,Bleachers,"Exercise, swimming and other sports"
+1295,"Field hockey (activity, apparel or equipment)",Ball and team sports
+1299,"Snow tubing (activity, apparel or equipment)","Exercise, swimming and other sports"
+1301,Tricycles,"Toys, playground and baby products"
+1309,Kites or kite string,"Toys, playground and baby products"
+1310,Pogo sticks,"Toys, playground and baby products"
+1313,Fireworks,"Toys, playground and baby products"
+1314,Rocketry sets,"Toys, playground and baby products"
+1319,Metal or plastic molding sets,"Toys, playground and baby products"
+1322,"Children's play tents, play tunnels or other enclosures","Toys, playground and baby products"
+1325,Inflatable toys,"Toys, playground and baby products"
+1326,"Blocks, stacking toys or pull toys","Toys, playground and baby products"
+1327,"Nonwheeled riding toys, unpowered","Toys, playground and baby products"
+1328,Wagons (children's),"Toys, playground and baby products"
+1329,"Scooters, unpowered","Scooters, e-bikes and off-road vehicles"
+1330,Powered riding toys,"Toys, playground and baby products"
+1333,"Skateboards, unpowered or unspecified","Scooters, e-bikes and off-road vehicles"
+1338,Toy bows or arrows,"Toys, playground and baby products"
+1342,Costumes or masks,"Toys, playground and baby products"
+1344,Toy musical instruments,"Toys, playground and baby products"
+1345,Building sets,"Toys, playground and baby products"
+1346,Clacker balls,"Toys, playground and baby products"
+1347,Balloons (toy),"Toys, playground and baby products"
+1349,Stilts,"Toys, playground and baby products"
+1350,Squeeze or squeaker toys,"Toys, playground and baby products"
+1352,Slingshots or sling-propelled toys,"Toys, playground and baby products"
+1353,Toy boxes or chests,"Toys, playground and baby products"
+1354,Marbles,"Toys, playground and baby products"
+1362,Woodburning kits,"Toys, playground and baby products"
+1365,Water toys,"Toys, playground and baby products"
+1376,Molding compounds,"Toys, playground and baby products"
+1381,"Toys, not elsewhere classified","Toys, playground and baby products"
+1389,Other toy weapons (nonprojectile),"Toys, playground and baby products"
+1390,"Toy guns, not specified","Toys, playground and baby products"
+1392,Toy sports equipment,"Toys, playground and baby products"
+1393,Chemistry sets or science kits,"Toys, playground and baby products"
+1394,"Dolls, plush toys, and action figures","Toys, playground and baby products"
+1395,"Toys, not specified","Toys, playground and baby products"
+1398,"Wheeled riding toys, unpowered","Toys, playground and baby products"
+1399,Toy guns with projectiles,"Toys, playground and baby products"
+1401,"Power lawn mowers, not specified","Tools, garden and hardware"
+1402,Manual push mowers (unpowered),"Tools, garden and hardware"
+1403,Other unpowered garden tools,"Tools, garden and hardware"
+1405,Garden tractors,"Tools, garden and hardware"
+1406,"Snow throwers, blowers","Tools, garden and hardware"
+1407,Garden sprayers,"Tools, garden and hardware"
+1408,Power tillers or cultivators,"Tools, garden and hardware"
+1409,Other power garden tools,"Tools, garden and hardware"
+1411,Chain saws,"Tools, garden and hardware"
+1413,"Greenhouse or gardening supplies (excl hoses, sprayers, etc","Tools, garden and hardware"
+1414,"Garden hoses, nozzles or sprinklers","Tools, garden and hardware"
+1415,Manual snow or ice removal tools,"Tools, garden and hardware"
+1422,Riding power lawn mowers,"Tools, garden and hardware"
+1425,Wheelbarrows or lawn carts,"Tools, garden and hardware"
+1426,Hatchets or axes,"Tools, garden and hardware"
+1427,Power hedge trimmers,"Tools, garden and hardware"
+1430,Seed and fertilizer spreaders,"Tools, garden and hardware"
+1431,Grass and leaf catchers (attachments for lawn mowers),"Tools, garden and hardware"
+1432,Animal traps,"Tools, garden and hardware"
+1433,Power leaf mulchers and grinders,"Tools, garden and hardware"
+1439,"Lawn mowers, not specified","Tools, garden and hardware"
+1441,Lawn vacuums,"Tools, garden and hardware"
+1445,Plant foods or fertilizers for potted plants,"Tools, garden and hardware"
+1447,"Pruning or trimming equipment, not specified","Tools, garden and hardware"
+1448,Rotary power lawn mowers,"Tools, garden and hardware"
+1449,Manual hedge trimmers,"Tools, garden and hardware"
+1450,Manual lawn trimmers or edgers,"Tools, garden and hardware"
+1452,Outdoor electric lighting equipment,"Tools, garden and hardware"
+1453,Other manual pruning or trimming equipment,"Tools, garden and hardware"
+1454,Other power pruning or trimming equipment,"Tools, garden and hardware"
+1455,"Manual pruning or trimming equipment, not specified","Tools, garden and hardware"
+1456,"Power pruning or trimming equipment, not specified","Tools, garden and hardware"
+1457,Log splitters,"Tools, garden and hardware"
+1460,"Insect traps, powered","Tools, garden and hardware"
+1461,Leaf blowers,"Tools, garden and hardware"
+1462,"Pumps, not elsewhere classified","Tools, garden and hardware"
+1463,"Brushcutters, powered","Tools, garden and hardware"
+1464,"Lawn trimmers or edgers, powered (excl. brushcutters)","Tools, garden and hardware"
+1465,"Decorative yard equipment, excl water features","Tools, garden and hardware"
+1466,"Decorative water features, incl man-made ponds & fountains","Tools, garden and hardware"
+1502,Baby changing tables,"Toys, playground and baby products"
+1505,Baby carriages,"Toys, playground and baby products"
+1506,Baby gates or barriers,"Toys, playground and baby products"
+1508,Baby walkers or jumpers,"Toys, playground and baby products"
+1509,Baby bottles or nipples,"Toys, playground and baby products"
+1510,Bottle warmers,"Toys, playground and baby products"
+1511,Sterilizers (home use),"Toys, playground and baby products"
+1512,Diapers,"Toys, playground and baby products"
+1513,Playpens,"Toys, playground and baby products"
+1517,Baby rattles,"Toys, playground and baby products"
+1519,Car seats (for infants or children),"Toys, playground and baby products"
+1520,Baby exercisers,"Toys, playground and baby products"
+1522,Baby strollers,"Toys, playground and baby products"
+1524,Baby harnesses,"Toys, playground and baby products"
+1525,Pacifiers or teething rings,"Toys, playground and baby products"
+1526,Crib mobiles or crib gyms,"Toys, playground and baby products"
+1528,Diaper pails,"Toys, playground and baby products"
+1529,Portable cribs,"Toys, playground and baby products"
+1531,Baby carriers (bicycle-mounted),"Toys, playground and baby products"
+1533,Night-lights,"Toys, playground and baby products"
+1535,Potty chairs or training seats,"Toys, playground and baby products"
+1537,Bassinets or cradles,"Toys, playground and baby products"
+1539,Shoelace fasteners (for infants),"Toys, playground and baby products"
+1542,Baby mattresses or pads,"Toys, playground and baby products"
+1543,Nonportable cribs,"Toys, playground and baby products"
+1544,Baby baths or bathinettes,"Toys, playground and baby products"
+1545,"Cribs, not specified","Toys, playground and baby products"
+1548,"Baby carriers, not specified","Toys, playground and baby products"
+1549,Other baby carriers,"Toys, playground and baby products"
+1550,"Infant & toddler play ctrs, excl jumpers,bouncers&exercisers","Toys, playground and baby products"
+1551,Diaper fasteners,"Toys, playground and baby products"
+1552,"Cribs, nonportable or not specified","Toys, playground and baby products"
+1553,Portable baby swings (for home use),"Toys, playground and baby products"
+1554,Safety pins,"Toys, playground and baby products"
+1555,High chairs,"Toys, playground and baby products"
+1556,Attached highchair,"Toys, playground and baby products"
+1557,Baby bathtub seats or rings (not toys),"Toys, playground and baby products"
+1558,Baby bouncer seats (excl. jumpers),"Toys, playground and baby products"
+1560,Baby slings and wraps,"Toys, playground and baby products"
+1561,Framed baby carriers (carried on back),"Toys, playground and baby products"
+1562,Other soft baby carriers,"Toys, playground and baby products"
+1602,Hair dryers,"Clothing, footwear and personal items"
+1604,Cigarette or pipe lighters,"Clothing, footwear and personal items"
+1605,"Wigs, falls or hairpieces","Clothing, footwear and personal items"
+1607,Eye protection devices,"Clothing, footwear and personal items"
+1610,Massage devices or vibrators,"Clothing, footwear and personal items"
+1612,Saunas,"Clothing, footwear and personal items"
+1615,Footwear,"Clothing, footwear and personal items"
+1616,Jewelry,"Clothing, footwear and personal items"
+1617,Ear protection devices,"Clothing, footwear and personal items"
+1618,Respiratory protection devices,"Clothing, footwear and personal items"
+1619,Personal protection devices,"Clothing, footwear and personal items"
+1622,Watches,"Clothing, footwear and personal items"
+1623,Luggage,"Clothing, footwear and personal items"
+1625,Lighted make-up mirrors,"Clothing, footwear and personal items"
+1634,Heat or infrared lamps,"Clothing, footwear and personal items"
+1637,Electric combs,"Clothing, footwear and personal items"
+1638,"Combs or hairbrushes, unpowered","Clothing, footwear and personal items"
+1641,Clothesbrushes,"Clothing, footwear and personal items"
+1643,"Keys, key rings or key chains","Clothing, footwear and personal items"
+1644,Nightwear,"Clothing, footwear and personal items"
+1645,Day wear,"Clothing, footwear and personal items"
+1646,Outerwear,"Clothing, footwear and personal items"
+1647,Clothing accessories,"Clothing, footwear and personal items"
+1650,Desk supplies,"Clothing, footwear and personal items"
+1651,"Combs, not specified","Clothing, footwear and personal items"
+1654,Paper cutters,"Clothing, footwear and personal items"
+1658,"Clothing, not specified","Clothing, footwear and personal items"
+1659,"Manicure, pedicure, and make-up brushes/tools","Clothing, footwear and personal items"
+1660,Umbrellas,"Clothing, footwear and personal items"
+1661,Nonelectric razors or shavers,"Clothing, footwear and personal items"
+1662,"Hair grooming equipment or accessories, n.s.","Clothing, footwear and personal items"
+1664,Electric razors or shavers,"Clothing, footwear and personal items"
+1667,"Razors or shavers, not specified","Clothing, footwear and personal items"
+1669,Pins and needles,"Clothing, footwear and personal items"
+1671,Sewing basket articles,"Clothing, footwear and personal items"
+1677,Other clothing,"Clothing, footwear and personal items"
+1678,Bath or facial cleansing brushes,"Clothing, footwear and personal items"
+1679,"Grocery or shopping carts, unpowered","Containers, chemicals and other items"
+1680,"Dollies, handtrucks or luggage carriers","Tools, garden and hardware"
+1682,"Hair curlers, curling irons, clips & hairpins","Clothing, footwear and personal items"
+1683,Hair clippers and trimmers,"Clothing, footwear and personal items"
+1684,"Carts, other or not specified","Clothing, footwear and personal items"
+1685,Pens and pencils,"Clothing, footwear and personal items"
+1686,Coins,"Clothing, footwear and personal items"
+1687,"Lighters, not specified","Clothing, footwear and personal items"
+1688,"Fuel multi-purpose lighters, incl. micro-torches","Clothing, footwear and personal items"
+1689,Electric multi-purpose lighters,"Clothing, footwear and personal items"
+1690,"Multi-purpose lighters, not specified","Clothing, footwear and personal items"
+1701,Artificial christmas trees,"Containers, chemicals and other items"
+1711,Christmas tree lights,"Containers, chemicals and other items"
+1712,Christmas tree stands or supports,"Containers, chemicals and other items"
+1714,Seasonal decorations,"Containers, chemicals and other items"
+1715,Pet supplies,"Containers, chemicals and other items"
+1718,Flares,"Containers, chemicals and other items"
+1719,Lunch boxes or pails,"Containers, chemicals and other items"
+1720,Party favors,"Containers, chemicals and other items"
+1726,Lockers,"Containers, chemicals and other items"
+1728,Matchbooks,"Containers, chemicals and other items"
+1729,Christmas decorations (nonelectric),"Containers, chemicals and other items"
+1730,Wooden matches,"Containers, chemicals and other items"
+1731,"Matches, not specified","Containers, chemicals and other items"
+1733,Vending machines,"Containers, chemicals and other items"
+1734,Music boxes or chimes,"Containers, chemicals and other items"
+1735,Coin-operated car-washing equipment,"Containers, chemicals and other items"
+1736,Electric holiday decorations (excl. christmas tree lights),"Containers, chemicals and other items"
+1738,"Public use items, not elsewhere classified","Containers, chemicals and other items"
+1739,"Ashtrays, electric or battery operated","Containers, chemicals and other items"
+1740,"Ashtrays, not elec. or battery or not specified","Containers, chemicals and other items"
+1741,Tarpaulins,"Containers, chemicals and other items"
+1742,Heating or cooling comfort packs (nonelectric),"Containers, chemicals and other items"
+1744,"Motorized vehicles, nec (3 or more wheels)","Scooters, e-bikes and off-road vehicles"
+1803,Thermal or sound insulation materials,"Doors, windows, walls and yard structures"
+1807,Floors or flooring materials,"Floors, rugs and carpets"
+1808,Outdoor awnings or shutters,"Doors, windows, walls and yard structures"
+1812,"Gutters, drainpipes, downspouts or run-off pipes","Doors, windows, walls and yard structures"
+1816,Scaffolding,Ladders and step stools
+1817,"Porches, balconies, open-side floors or floor openings","Doors, windows, walls and yard structures"
+1818,"Cisterns, cesspools or septic tanks","Doors, windows, walls and yard structures"
+1819,"Nails, screws, carpet tacks or thumbtacks","Tools, garden and hardware"
+1820,Cabinet or door hardware,"Doors, windows, walls and yard structures"
+1821,Clotheslines or clothes drying racks,"Doors, windows, walls and yard structures"
+1826,Storm windows,"Doors, windows, walls and yard structures"
+1828,Window screens,"Doors, windows, walls and yard structures"
+1829,"Handrails, railings or banisters","Stairs, ramps and railings"
+1840,Pull-down or folding stairs,"Stairs, ramps and railings"
+1842,Stairs or steps,"Stairs, ramps and railings"
+1843,Ramps or landings,"Stairs, ramps and railings"
+1854,Plastic panels for doors or windows,"Doors, windows, walls and yard structures"
+1857,Artificial turf,"Doors, windows, walls and yard structures"
+1863,Wallpaper,"Doors, windows, walls and yard structures"
+1864,Counters or countertops,Kitchen products and appliances
+1865,Poles,"Doors, windows, walls and yard structures"
+1866,General home or room involvement in fires,"Containers, chemicals and other items"
+1870,Window sills or frames,"Doors, windows, walls and yard structures"
+1871,Fences or fence posts,"Doors, windows, walls and yard structures"
+1876,"House repair or construction materials,nec","Doors, windows, walls and yard structures"
+1878,Door sills or frames,"Doors, windows, walls and yard structures"
+1884,Ceilings and walls (interior part of completed structure),"Doors, windows, walls and yard structures"
+1885,Wood paneling and particleboard,"Doors, windows, walls and yard structures"
+1886,Garage doors (excl. automatic garage doors or openers),"Doors, windows, walls and yard structures"
+1887,Tool sheds or greenhouse structures,"Doors, windows, walls and yard structures"
+1888,Window or door security barriers,"Doors, windows, walls and yard structures"
+1889,"Elevators or other lifts (excl. escalators, hoists, jacks,","Stairs, ramps and railings"
+1890,Escalators,"Stairs, ramps and railings"
+1891,Moving walks,"Stairs, ramps and railings"
+1892,Glass doors or doors with glass panels,"Doors, windows, walls and yard structures"
+1893,"Doors, other or not specified","Doors, windows, walls and yard structures"
+1894,"Windows and window glass, other than storm windows","Doors, windows, walls and yard structures"
+1895,Tree stands (hunting),"Doors, windows, walls and yard structures"
+1898,Gas fumes or gas vapors of unknown origin,"Containers, chemicals and other items"
+1899,Carbon monoxide poisoning (when source is unknown,"Containers, chemicals and other items"
+1903,Alcohol (beverage),"Containers, chemicals and other items"
+1913,"Cosmetics, incl facial & eye make-up, deodorants, etc.","Clothing, footwear and personal items"
+1914,Veterinary medicines,"Containers, chemicals and other items"
+1915,Liniments or rubbing compounds,"Containers, chemicals and other items"
+1916,Preparations containing iron salts,"Containers, chemicals and other items"
+1923,Aspirin or aspirin compounds,"Containers, chemicals and other items"
+1927,Liquid drugs,"Containers, chemicals and other items"
+1928,Antihistamines,"Containers, chemicals and other items"
+1929,"Drugs or medications, not specified","Containers, chemicals and other items"
+1930,Aspirin substitutes,"Containers, chemicals and other items"
+1931,Tablet or capsule drugs,"Containers, chemicals and other items"
+1932,Other drugs or medications,"Containers, chemicals and other items"
+1934,Hot water,Bathroom fixtures
+1936,Bbs or pellets,"Containers, chemicals and other items"
+2300,School equipment,"Containers, chemicals and other items"
+2640,Oral hygiene products,"Clothing, footwear and personal items"
+3200,"Water tubing (activity, apparel or equipment)","Exercise, swimming and other sports"
+3202,Pedal-powered adult vehicles (three or more wheels),Bicycles
+3203,"Skeet shooting (activity, apparel or equipment)","Exercise, swimming and other sports"
+3215,Mopeds or power-assisted cycles,"Scooters, e-bikes and off-road vehicles"
+3216,"Roller skating (activity, apparel or equipment)","Exercise, swimming and other sports"
+3217,"Skating (activity/apparel, or equipment) other/not specified","Exercise, swimming and other sports"
+3218,Charcoal or wood-burning grills,Kitchen products and appliances
+3219,Other playground equipment,"Toys, playground and baby products"
+3221,Above-ground swimming pools (excl portable pools),"Exercise, swimming and other sports"
+3222,"Badminton (activity, apparel or equipment)","Exercise, swimming and other sports"
+3223,"Fishing (activity, apparel or equipment)","Exercise, swimming and other sports"
+3229,Electric grills,Kitchen products and appliances
+3230,Kerosene grills or stoves,Kitchen products and appliances
+3233,Other grills or stoves,"Exercise, swimming and other sports"
+3234,"Rugby (activity, apparel or equipment)",Ball and team sports
+3235,"Other ball sports (activity, apparel or equipment)",Ball and team sports
+3236,"Ball sports (activity, apparel or equipment), n.s.",Ball and team sports
+3245,"Street hockey (activity, apparel or equipment)",Ball and team sports
+3246,Swings or swing sets,"Toys, playground and baby products"
+3247,"Ice or snow boating (activity, apparel or equipment)","Exercise, swimming and other sports"
+3248,Gas or lp grills or stoves (for outdoor use),Kitchen products and appliances
+3249,"Grills, not specified",Kitchen products and appliances
+3250,Portable food or beverage coolers,Kitchen products and appliances
+3251,Built-in swimming pools,"Exercise, swimming and other sports"
+3252,Sleeping bags,"Exercise, swimming and other sports"
+3254,"Cheerleading (activity, apparel or equipment)",Ball and team sports
+3255,"Ice skating (activity, apparel or equipment)","Exercise, swimming and other sports"
+3256,"Squash, racquet ball or paddle ball",Ball and team sports
+3257,"Martial arts (activity, apparel or equipment)","Exercise, swimming and other sports"
+3259,Go-carts,"Scooters, e-bikes and off-road vehicles"
+3260,"Fencing (activity, apparel or equipment)","Exercise, swimming and other sports"
+3261,"Shuffleboard (activity, apparel or equipment)","Exercise, swimming and other sports"
+3262,Swimming pool equipment,"Exercise, swimming and other sports"
+3265,"Weight lifting (activity, apparel or equipment)","Exercise, swimming and other sports"
+3272,"Hockey (activity, apparel or equipment), not specified",Ball and team sports
+3273,"Playground equipment, not specified","Toys, playground and baby products"
+3274,"Swimming (activity, apparel or equipment)","Exercise, swimming and other sports"
+3276,"Water polo (activity, apparel or equipment)",Ball and team sports
+3277,Exercise equipment,"Exercise, swimming and other sports"
+3278,"Dancing (activity, apparel or equipment)","Exercise, swimming and other sports"
+3279,Flotation toys (excl official life-saving devices),"Toys, playground and baby products"
+3282,"Curling (activity, apparel or equipment)","Exercise, swimming and other sports"
+3283,"Snow skiing (activity, apparel or equipment)","Exercise, swimming and other sports"
+3284,"Tennis (activity, apparel or equipment)",Ball and team sports
+3285,All terrain vehicles (three wheels/off-road only),"Scooters, e-bikes and off-road vehicles"
+3286,All terrain vehicles (four wheels/off road only),"Scooters, e-bikes and off-road vehicles"
+3287,All terrain vehicles (# of wheels unspecified/off road),"Scooters, e-bikes and off-road vehicles"
+3288,Dune buggies/beach buggies,"Scooters, e-bikes and off-road vehicles"
+3289,"Darts, for indoor use (activity or equipment)","Exercise, swimming and other sports"
+3290,"Darts, lawn (activity or equipment)","Exercise, swimming and other sports"
+3291,"Darts, not otherwise specified (n.o.s.)","Exercise, swimming and other sports"
+3293,"Water slides, not elsewhere classified","Exercise, swimming and other sports"
+3294,"Water slides, backyard/home (not swimming pool slides)","Toys, playground and baby products"
+3295,"Water slides, public (stationary amusement rides)","Exercise, swimming and other sports"
+3296,All terr. veh. (more than 4 wheels; exclusively off-rd.,"Scooters, e-bikes and off-road vehicles"
+3297,"In-line skating (activity, apparel or equipment)","Exercise, swimming and other sports"
+3299,"Exercise (activity or apparel, w/o equip)","Exercise, swimming and other sports"
+4002,"Bedding, not specified",Beds and bedding
+4004,Mirrors or mirror glass,"Doors, windows, walls and yard structures"
+4005,Filters,"Containers, chemicals and other items"
+4008,Nonelectric blankets,Beds and bedding
+4009,Nonbaby mattresses,Beds and bedding
+4010,"Mattresses, not specified",Beds and bedding
+4011,Inflatable furniture,"Chairs, tables and other furniture"
+4013,Other furniture,"Chairs, tables and other furniture"
+4014,"Furniture, not specified","Chairs, tables and other furniture"
+4016,Beach chairs or folding chairs,"Chairs, tables and other furniture"
+4025,Barstools or kitchen stools,"Chairs, tables and other furniture"
+4030,"Bathtub or shower enclosures, not specified",Bathroom fixtures
+4039,Other electric lighting equipment,"Containers, chemicals and other items"
+4041,"Electric lighting equipment, not specified","Containers, chemicals and other items"
+4042,"Lighting equipment, not specified","Containers, chemicals and other items"
+4045,Fabrics (not part of finished item),"Containers, chemicals and other items"
+4047,"Books, magazines, albums or scrapbooks","Containers, chemicals and other items"
+4050,Pillows,Beds and bedding
+4051,Sheets or pillowcases,Beds and bedding
+4054,Other bedding,Beds and bedding
+4055,"Drapery or curtain rods, hooks or rings","Containers, chemicals and other items"
+4056,"Cabinets, racks, room dividers and shelves, nec","Chairs, tables and other furniture"
+4057,"Tables (excl.  baby changing tables, billiard or pool tables","Chairs, tables and other furniture"
+4058,"Bars and bar accessories, not elsewhere classified","Chairs, tables and other furniture"
+4060,Fuel-burning lighting equipment,"Containers, chemicals and other items"
+4061,Electric outlets or receptacles,"Containers, chemicals and other items"
+4062,Electric wire or wiring systems (excl panelboards recept,"Containers, chemicals and other items"
+4063,"Panelboards, circuit breakers, gfci""s, or fuses","Containers, chemicals and other items"
+4064,Futons,Beds and bedding
+4065,"Clocks, electric or battery operated","Containers, chemicals and other items"
+4066,"Scales, electric/battery operated (exclud. baby scales)","Containers, chemicals and other items"
+4067,"Clocks, not elec. or battery or not specified","Containers, chemicals and other items"
+4068,"Scales, not elec. or battery or not specified","Containers, chemicals and other items"
+4069,Cots,Beds and bedding
+4070,"Floor lamps or table lamps, halogen","Containers, chemicals and other items"
+4071,"Floor lamps or table lamps, electric (excl halogen)","Containers, chemicals and other items"
+4074,"Chairs, other or not specified","Chairs, tables and other furniture"
+4075,Bed rails,Beds and bedding
+4076,"Beds or bedframes, other or not specified",Beds and bedding
+4077,Extension or straight ladders,Ladders and step stools
+4078,"Ladders, other or not specified",Ladders and step stools
+4079,"Footstools, ottomans or hassocks","Chairs, tables and other furniture"
+4080,"Stools, other or not specified","Chairs, tables and other furniture"
+4081,"Cords, electrical, other or not specified","Containers, chemicals and other items"
+4082,Toddler beds,Beds and bedding
+4083,Surge suppressors or power strips,"Containers, chemicals and other items"
+4084,Residential alternative energy systems for on-site power gen,"Containers, chemicals and other items"
+4802,"Straps, non-stretch, other, or not specified","Containers, chemicals and other items"
+5001,Other toy weapons (projectile),"Toys, playground and baby products"
+5005,"Riding toys, not specified","Toys, playground and baby products"
+5006,Other toy guns,"Toys, playground and baby products"
+5007,"Toy weapons, not specified","Toys, playground and baby products"
+5010,Crayons or chalk,"Toys, playground and baby products"
+5011,"Book bags or back carriers (exc. baby carr. luggage, cam","Toys, playground and baby products"
+5013,Toy make-up kits or cosmetics,"Toys, playground and baby products"
+5015,"Toy caps, cap toys or cap guns","Toys, playground and baby products"
+5016,"Balls, other or not specified",Ball and team sports
+5017,Flying discs and boomerangs,"Toys, playground and baby products"
+5018,Doll houses and other play scenes,"Toys, playground and baby products"
+5019,Games or game parts (excl marbles & computer games),"Toys, playground and baby products"
+5020,"Pretend electronics, tools, housewares & appliances","Toys, playground and baby products"
+5021,Toy vehicles (excluding riding toys),"Toys, playground and baby products"
+5022,"Scooters, powered","Scooters, e-bikes and off-road vehicles"
+5023,"Scooters, unpowered","Scooters, e-bikes and off-road vehicles"
+5024,"Scooters, unspecified","Scooters, e-bikes and off-road vehicles"
+5025,Hoverboards and powered skateboards,"Scooters, e-bikes and off-road vehicles"
+5029,"Camping equipment (excl. trailers, lighting equipment,","Exercise, swimming and other sports"
+5030,"Track & field (act., apparel, eqp.; ex.  jog, run fit)","Exercise, swimming and other sports"
+5031,"Snowboarding (activity, apparel or equipment)","Exercise, swimming and other sports"
+5032,"Roller hockey (activity, apparel or equipment)",Ball and team sports
+5033,Mountain or all-terrain bicycles and accessories,Bicycles
+5034,"Softball (activity, apparel or equipment)",Ball and team sports
+5035,"Minibikes, powered","Scooters, e-bikes and off-road vehicles"
+5036,"Two-wheeled, powered, off-road vehicles","Scooters, e-bikes and off-road vehicles"
+5037,Hammocks,"Toys, playground and baby products"
+5038,Personal fitness/activity trackers,"Clothing, footwear and personal items"
+5040,"Bicycles and accessories, (excl.mountain or all-terrain)",Bicycles
+5041,"Baseball (activity, apparel or equipment; excl softball)",Ball and team sports
+5042,"Scooters / skateboards, powered","Scooters, e-bikes and off-road vehicles"
+5043,Portable swimming pools,"Toys, playground and baby products"
+5044,Utility vehicles,"Scooters, e-bikes and off-road vehicles"
+5045,Electric power-assisted pedal bicycles,"Scooters, e-bikes and off-road vehicles"
+5046,"Power-assisted cycles, not elsewhere classified","Scooters, e-bikes and off-road vehicles"
+5555,< 5 poisonings - no other code,"Containers, chemicals and other items"

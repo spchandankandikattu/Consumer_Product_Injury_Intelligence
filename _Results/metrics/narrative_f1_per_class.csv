@@ -1,0 +1,17 @@
+product_group,TF-IDF + Logistic Regression,LSTM,Bidirectional GRU,test_cases
+Ball and team sports,0.979,0.985,0.987,5945
+Bathroom fixtures,0.936,0.934,0.944,2311
+Beds and bedding,0.939,0.946,0.949,4047
+Bicycles,0.971,0.985,0.985,1878
+"Chairs, tables and other furniture",0.923,0.936,0.941,5452
+"Clothing, footwear and personal items",0.856,0.871,0.895,2676
+"Containers, chemicals and other items",0.843,0.853,0.878,3991
+"Doors, windows, walls and yard structures",0.908,0.922,0.93,4311
+"Exercise, swimming and other sports",0.93,0.939,0.948,5300
+"Floors, rugs and carpets",0.897,0.907,0.908,5691
+Kitchen products and appliances,0.882,0.894,0.906,3801
+Ladders and step stools,0.944,0.95,0.953,670
+"Scooters, e-bikes and off-road vehicles",0.967,0.978,0.981,2336
+"Stairs, ramps and railings",0.959,0.968,0.967,4786
+"Tools, garden and hardware",0.876,0.878,0.9,2308
+"Toys, playground and baby products",0.892,0.897,0.907,3371

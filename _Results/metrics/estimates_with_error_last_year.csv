@@ -1,0 +1,18 @@
+product_group,sample_cases,estimate,cv_percent,low_95,high_95,stable
+All products,402416,16191840,8.0,13653988,18729692,True
+"Floors, rugs and carpets",49777,2315731,14.1,1674002,2957461,True
+"Exercise, swimming and other sports",35749,1417893,9.8,1145325,1690462,True
+"Chairs, tables and other furniture",36486,1401989,7.9,1184718,1619260,True
+Ball and team sports,41761,1389641,8.6,1154087,1625195,True
+"Stairs, ramps and railings",30906,1284236,8.9,1060545,1507926,True
+Beds and bedding,28554,1095584,8.4,916141,1275028,True
+"Doors, windows, walls and yard structures",27068,1086669,7.3,930687,1242651,True
+Kitchen products and appliances,24435,1074502,8.0,906884,1242119,True
+"Containers, chemicals and other items",25922,1053428,8.3,882765,1224091,True
+"Tools, garden and hardware",14537,758352,9.3,620624,896080,True
+"Clothing, footwear and personal items",18363,719532,8.9,594425,844640,True
+"Scooters, e-bikes and off-road vehicles",16783,687011,10.1,551078,822945,True
+Bathroom fixtures,15510,668057,8.9,551063,785051,True
+"Toys, playground and baby products",21879,618878,9.5,503887,733870,True
+Bicycles,10551,421198,9.1,346097,496298,True
+Ladders and step stools,4135,199138,10.1,159865,238410,True

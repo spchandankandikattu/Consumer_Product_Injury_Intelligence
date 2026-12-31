@@ -1,0 +1,13 @@
+question,precision_at_5,best_similarity
+fell from ladder while cleaning gutters,1.0,0.86
+teenager crashed electric scooter,1.0,0.87
+cut finger with kitchen knife,1.0,0.94
+child fell from bunk bed,1.0,0.86
+slipped in the shower,1.0,0.77
+trampoline broken leg,1.0,0.9
+burned hand on hot stove,0.0,0.97
+fell down the stairs,1.0,0.85
+fireworks burn,0.0,0.98
+swallowed a coin,1.0,0.99
+bicycle crash without helmet,1.0,0.76
+chainsaw cut leg,0.2,0.86

@@ -1,0 +1,25 @@
+age_group,position_in_group,product_name,national_estimate
+0-4,1,"Beds or bedframes, other or not specified",1044072.0
+0-4,2,Floors or flooring materials,601357.0
+0-4,3,"Sofas, couches, davenports, divans or studio couches",464064.0
+5-12,1,"Bicycles and accessories, (excl.mountain or all-terrain)",536643.0
+5-12,2,"Football (activity, apparel or equipment)",527463.0
+5-12,3,Trampolines,416006.0
+13-19,1,"Basketball, activity and related equipment",1109535.0
+13-19,2,"Football (activity, apparel or equipment)",1000088.0
+13-19,3,"Soccer (activity, apparel or equipment)",590298.0
+20-34,1,Stairs or steps,1217522.0
+20-34,2,"Knives, not elsewhere classified",693076.0
+20-34,3,Floors or flooring materials,551050.0
+35-49,1,Stairs or steps,1211710.0
+35-49,2,Floors or flooring materials,680481.0
+35-49,3,"Knives, not elsewhere classified",455278.0
+50-64,1,Stairs or steps,1455612.0
+50-64,2,Floors or flooring materials,1379639.0
+50-64,3,"Beds or bedframes, other or not specified",695986.0
+65-79,1,Floors or flooring materials,2546854.0
+65-79,2,Stairs or steps,1404583.0
+65-79,3,"Beds or bedframes, other or not specified",1299742.0
+80+,1,Floors or flooring materials,2911847.0
+80+,2,"Beds or bedframes, other or not specified",1378625.0
+80+,3,Stairs or steps,682747.0

@@ -1,0 +1,52 @@
+{
+  "threshold": 0.13,
+  "low_limit": 0.05,
+  "best_params": {
+    "subsample": 0.8,
+    "n_estimators": 200,
+    "min_child_weight": 1,
+    "max_depth": 4,
+    "learning_rate": 0.2,
+    "colsample_bytree": 0.6
+  },
+  "train_rows": 1421262,
+  "comparison_train_rows": 300000,
+  "validation_rows": 473755,
+  "test_rows": 473755,
+  "cv_roc_auc_mean": 0.8804,
+  "cv_roc_auc_std": 0.0023,
+  "test": {
+    "accuracy": 0.7961,
+    "precision": 0.3528,
+    "recall": 0.8093,
+    "f1": 0.4914,
+    "roc_auc": 0.8828,
+    "pr_auc": 0.5713
+  },
+  "test_weighted": {
+    "accuracy": 0.7961,
+    "precision": 0.3457,
+    "recall": 0.8369,
+    "f1": 0.4892,
+    "roc_auc": 0.8804,
+    "pr_auc": 0.5759
+  },
+  "time_test": {
+    "accuracy": 0.7811,
+    "precision": 0.3665,
+    "recall": 0.8063,
+    "f1": 0.5039,
+    "roc_auc": 0.8741,
+    "pr_auc": 0.5701
+  },
+  "confusion_matrix": [
+    [
+      330496,
+      85602
+    ],
+    [
+      10993,
+      46664
+    ]
+  ]
+}

@@ -1,0 +1,96 @@
+Feature_Group,Feature_Value,Mean_Abs_SHAP,Mean_SHAP_When_Present,Direction
+diagnosis_name,Fracture,0.3856,0.8591,Raises risk
+diagnosis_name,"Strain, sprain",0.2748,-2.1784,Lowers risk
+age_group,80+,0.2446,1.1442,Raises risk
+age_group,65-79,0.2419,0.8049,Raises risk
+age_group,0-4,0.1843,-0.8022,Lowers risk
+body_part_name,Finger,0.1518,-1.3478,Lowers risk
+diagnosis_name,Laceration,0.1425,-0.5337,Lowers risk
+age_group,5-12,0.1373,-0.543,Lowers risk
+diagnosis_name,"Contusion, abrasion",0.1366,-0.7311,Lowers risk
+diagnosis_name,Internal injury,0.1239,0.3467,Raises risk
+age_group,50-64,0.1206,0.416,Raises risk
+sex_name,Female,0.1102,-0.1146,Lowers risk
+body_part_name,Lower trunk,0.0922,0.4661,Raises risk
+product_group,"Floors, rugs and carpets",0.0921,0.389,Raises risk
+age_group,13-19,0.0841,-0.4229,Lowers risk
+location_name,Home,0.0709,0.0769,Raises risk
+body_part_name,Upper trunk,0.0663,0.4123,Raises risk
+body_part_name,All parts of body,0.0634,1.014,Raises risk
+product_group,Ball and team sports,0.0629,-0.4156,Lowers risk
+body_part_name,Shoulder,0.0579,-0.8294,Lowers risk
+age_group,20-34,0.052,-0.214,Lowers risk
+body_part_name,Not stated,0.0517,0.8473,Raises risk
+body_part_name,Foot,0.0497,-0.8297,Lowers risk
+body_part_name,Wrist,0.0484,-0.8974,Lowers risk
+body_part_name,Hand,0.0453,-0.7352,Lowers risk
+body_part_name,Upper leg,0.0425,1.2515,Raises risk
+diagnosis_name,Other / not stated,0.04,-0.0386,Lowers risk
+body_part_name,Head,0.0391,0.1238,Raises risk
+body_part_name,Toe,0.039,-1.2717,Lowers risk
+body_part_name,Internal,0.0358,1.1328,Raises risk
+drug,0,0.0344,-0.0223,Lowers risk
+sex_name,Male,0.0303,0.0297,Raises risk
+product_group,"Containers, chemicals and other items",0.0299,-0.2312,Lowers risk
+product_group,Beds and bedding,0.0274,0.1698,Raises risk
+product_group,"Scooters, e-bikes and off-road vehicles",0.0265,0.3526,Raises risk
+body_part_name,Ear,0.0258,-1.2034,Lowers risk
+product_group,Bathroom fixtures,0.0235,0.2378,Raises risk
+body_part_name,Neck,0.0209,0.5444,Raises risk
+body_part_name,Lower leg,0.0209,0.2362,Raises risk
+year,2025,0.0205,0.0562,Raises risk
+product_group,"Exercise, swimming and other sports",0.019,-0.1242,Lowers risk
+diagnosis_name,"Dermatitis, conjunctivitis",0.019,-2.0616,Lowers risk
+body_part_name,Face,0.0189,-0.0851,Lowers risk
+product_group,Kitchen products and appliances,0.0175,-0.157,Lowers risk
+age_group,35-49,0.0172,0.0814,Raises risk
+year,2020,0.0171,0.0651,Raises risk
+diagnosis_name,Concussion,0.0169,-0.5404,Lowers risk
+body_part_name,Knee,0.0167,-0.2041,Lowers risk
+diagnosis_name,"Burn, thermal",0.016,0.7629,Raises risk
+location_name,Street or highway,0.0157,0.3194,Raises risk
+diagnosis_name,"Burn, scald",0.0156,0.8779,Raises risk
+body_part_name,Ankle,0.0151,-0.1845,Lowers risk
+alcohol,1,0.0146,0.3208,Raises risk
+location_name,School or daycare,0.013,-0.224,Lowers risk
+fire,0,0.0118,-0.0075,Lowers risk
+season,Winter,0.0108,0.0205,Raises risk
+body_part_name,Lower arm,0.0103,-0.1407,Lowers risk
+diagnosis_name,Foreign body,0.0099,-0.3224,Lowers risk
+body_part_name,Pubic region,0.0083,0.663,Raises risk
+product_group,"Chairs, tables and other furniture",0.0079,-0.0453,Lowers risk
+drug,1,0.0072,0.1073,Raises risk
+diagnosis_name,Dislocation,0.0071,0.2161,Raises risk
+alcohol,0,0.0071,-0.004,Lowers risk
+body_part_name,Elbow,0.007,-0.0713,Lowers risk
+product_group,Bicycles,0.0069,0.0979,Raises risk
+body_part_name,Upper arm,0.0069,0.1238,Raises risk
+season,Summer,0.0067,-0.011,Lowers risk
+product_group,"Tools, garden and hardware",0.0067,-0.0281,Lowers risk
+location_name,Other public place,0.0066,-0.0242,Lowers risk
+body_part_name,Eyeball,0.0065,-0.3123,Lowers risk
+product_group,"Stairs, ramps and railings",0.0064,0.0125,Raises risk
+product_group,"Clothing, footwear and personal items",0.0062,-0.0681,Lowers risk
+year,2019,0.0061,-0.0175,Lowers risk
+location_name,Sports or recreation place,0.0057,0.0211,Raises risk
+diagnosis_name,Dental injury,0.0052,-0.635,Lowers risk
+product_group,Ladders and step stools,0.0048,0.1603,Raises risk
+product_group,"Toys, playground and baby products",0.0043,-0.0225,Lowers risk
+fire,1,0.0042,0.224,Raises risk
+diagnosis_name,Nerve damage,0.004,-0.5627,Lowers risk
+diagnosis_name,Avulsion,0.004,-0.2371,Lowers risk
+diagnosis_name,Poisoning,0.0036,-0.1003,Lowers risk
+product_group,"Doors, windows, walls and yard structures",0.0033,0.0201,Raises risk
+season,Spring,0.0033,0.0053,Raises risk
+year,2024,0.0031,0.0093,Raises risk
+diagnosis_name,Ingestion,0.0029,0.1177,Raises risk
+location_name,Not recorded,0.0018,0.0018,Raises risk
+year,2021,0.0012,-0.0039,Lowers risk
+diagnosis_name,Puncture,0.0011,0.0731,Raises risk
+season,Fall,0.0009,-0.0002,Lowers risk
+body_part_name,Mouth,0.0008,-0.025,Lowers risk
+diagnosis_name,Hemorrhage,0.0006,0.1283,Raises risk
+diagnosis_name,Anoxia,0.0006,-0.0232,Lowers risk
+diagnosis_name,Hematoma,0.0006,-0.0149,Lowers risk
+year,2023,0.0003,-0.0007,Lowers risk
+year,2022,0.0002,-0.0006,Lowers risk

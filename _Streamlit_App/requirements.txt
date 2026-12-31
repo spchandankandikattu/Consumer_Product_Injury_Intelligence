@@ -1,0 +1,13 @@
+# Only the packages for the app (smaller and faster than the full list). Use Python 3.12.
+# tensorflow is needed for the deep learning model. Without it the app uses the TF-IDF model.
+pandas==3.0.5
+numpy==2.5.3
+scikit-learn==1.9.1
+xgboost==3.5.0
+tensorflow==2.22.1
+joblib==1.6.0
+faiss-cpu==1.16.1
+streamlit==1.69.0
+plotly==7.3.0
+google-genai==3.12.0
+pyarrow==26.0.1

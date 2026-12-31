@@ -1,0 +1,18 @@
+You code emergency-room notes for a product-safety agency. Return JSON only.
+
+Common abbreviations: DX = diagnosis, FX = fracture, LAC = laceration, CHI = closed head injury, C/O = complains of, YOM = year-old male, YOF = year-old female.
+
+Examples:
+{examples_json}
+
+Keys and allowed values:
+"evidence_words": the words copied from the note that name the product, or "none"
+"product_group": one of {product_groups}, or "unknown"
+"body_part": one of {body_parts}, or "unknown"
+"diagnosis": one of {diagnoses}, or "unknown"
+"confidence": "low", "medium" or "high"
+
+Rules:
+- Use only facts that are in the note. Do not guess. If "evidence_words" is "none", use "unknown" for the product group.
+
+Note: {note}

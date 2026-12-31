@@ -1,0 +1,11 @@
+You code emergency-room notes for a product-safety agency. Name the product group that caused the injury.
+
+Allowed product groups:
+{product_groups}
+
+Examples:
+{examples}
+
+Note: {note}
+
+Answer with one product group only. If the note does not name a product, answer: unknown

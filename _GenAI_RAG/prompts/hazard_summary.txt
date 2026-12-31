@@ -1,0 +1,11 @@
+Write a short hazard summary for product-safety teams.
+
+Use ONLY the numbers in the FACTS. Do not invent numbers, recalls, laws or product defects.
+Use plain language and at most 150 words:
+1. One headline
+2. Three facts with numbers
+3. Three prevention ideas based on SAFETY TIPS
+
+FACTS: {facts}
+
+SAFETY TIPS: {tips}

@@ -1,0 +1,9 @@
+model,accuracy,precision,recall,f1,roc_auc,pr_auc
+Logistic Regression,0.7756,0.3272,0.7984,0.4641,0.8658,0.5117
+Decision Tree,0.7781,0.3304,0.8019,0.468,0.8576,0.5224
+Random Forest,0.7896,0.3456,0.8158,0.4855,0.8809,0.5573
+XGBoost,0.7909,0.3475,0.818,0.4878,0.8829,0.57
+Logistic Regression + SMOTE,0.7839,0.3346,0.7844,0.4691,0.8644,0.5133
+Keras neural network,0.7914,0.3475,0.8132,0.4869,0.8809,0.5634
+"XGBoost (tuned, all training data)",0.9004,0.7014,0.3159,0.4356,0.8828,0.5713
+"XGBoost (final, threshold 0.13)",0.7961,0.3528,0.8093,0.4914,0.8828,0.5713

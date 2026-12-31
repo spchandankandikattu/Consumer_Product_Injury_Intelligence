@@ -1,0 +1,6 @@
+{
+  "type": "lsa",
+  "model": "TF-IDF + TruncatedSVD trained on NEISS cases",
+  "dimensions": 128,
+  "documents": 120002
+}
