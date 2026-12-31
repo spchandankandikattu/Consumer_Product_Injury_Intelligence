@@ -13,7 +13,7 @@ with left:
 
 **Student:** S P Chandan KANDIKATTU
 
-**Tools:** Python, pandas, scikit-learn, XGBoost, SHAP, TensorFlow/Keras, FAISS, MySQL, Power BI and Streamlit
+**Tools:** Python, pandas, scikit-learn, XGBoost, SHAP, TensorFlow/Keras, FAISS, MySQL and Streamlit
 """)
     st.subheader("Method")
     st.markdown("""
@@ -22,7 +22,7 @@ with left:
 3. Train and compare models for hospital admission.
 4. Train and compare text models that find the product group.
 5. Build a search over 120,000 case texts (RAG) for the assistant.
-6. Show the results in Power BI and in this app.
+6. Show the results in this app.
 
 **Admission target:** 1 = treated and admitted, transferred for admission, or died. 0 = examined and sent home.
 Patients who were held for observation are not used for the model, because their result is not clear.
